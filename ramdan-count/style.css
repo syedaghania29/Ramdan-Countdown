@@ -1,0 +1,307 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: #fff5e9;
+}
+/* Main background */
+.ramadan-page {
+    min-height: 100vh;
+    padding: 25px 7%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            rgba(35, 25, 44, 0.48),
+            rgba(36, 25, 43, 0.62)
+        ),
+        url("https://i.pinimg.com/736x/30/4b/71/304b71059da8aa49f2a9a8d7e9f58b24.jpg");
+        background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+/* Header */
+.site-header {
+    width: 100%;
+    max-width: 1150px;
+    padding: 17px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid rgba(255, 230, 197, 0.25);
+    border-radius: 12px;
+    background: rgba(34, 25, 39, 0.42);
+    backdrop-filter: blur(8px);
+}
+.site-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    color: #fff0d5;
+}
+.logo-moon {
+    color: #f3c982;
+    font-size: 29px;
+}
+.header-caption {
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #e9d7c6;
+}
+/* Main content */
+.main-content {
+    width: 100%;
+    max-width: 900px;
+    text-align: center;
+    padding: 45px 15px;
+}
+/* Moon */
+.moon-symbol {
+    font-size: 60px;
+    line-height: 1;
+    color: #f4cf91;
+    margin-bottom: 20px;
+}
+/* Main heading */
+.welcome-text {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    color: #f5d5a6;
+    margin-bottom: 8px;
+}
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(55px, 8vw, 90px);
+    font-weight: 500;
+    color: #fff0d5;
+    line-height: 1.1;
+}
+.main-description {
+    margin-top: 15px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(14px, 2vw, 21px);
+    font-style: italic;
+    color: #f4dfd0;
+}
+/* Countdown cards */
+.countdown-wrapper {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+
+    max-width: 800px;
+    margin: 55px auto 0;
+}
+.countdown-card {
+    min-height: 145px;
+    padding: 22px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background-color: rgba(49, 34, 47, 0.73);
+    border: 1px solid rgba(243, 198, 135, 0.75);
+    border-radius: 13px;
+    transition: background 0.3s ease,
+                transform 0.3s ease,
+                border-color 0.3s ease;
+}
+.countdown-card:hover {
+    background: rgba(72, 48, 58, 0.88);
+    transform: translateY(-4px);
+    border-color: #ffe0a8;
+}
+.countdown-number {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 44px);
+    color: #fff1dc;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+}
+.countdown-label {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    color: #edcfaa;
+}
+/* Seconds */
+.seconds-display {
+    margin-top: 22px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #f3dfca;
+}
+.seconds-display span {
+    color: #ffdaa1;
+    font-weight: 700;
+}
+/* Expected arrival date */
+.arrival-date {
+    width: fit-content;
+    margin: 25px auto 0;
+    padding: 11px 23px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid rgba(248, 205, 146, 0.8);
+    border-radius: 30px;
+    background: rgba(49, 34, 47, 0.65);
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    color: #ffe2b1;
+}
+.date-dot {
+    width: 7px;
+    height: 7px;
+    background: #f7cb83;
+    border-radius: 50%;
+}
+/* Ramadan Mubarak banner */
+.ramadan-banner {
+    max-width: 800px;
+    width: 100%;
+    margin: 32px auto 0;
+    padding: 24px 20px;
+    background: rgba(45, 32, 46, 0.82);
+    border: 1px solid rgba(243, 198, 135, 0.65);
+    border-radius: 12px;
+    animation: bannerAppear 0.8s ease;
+}
+.ramadan-banner[hidden] {
+    display: none;
+}
+.ramadan-banner h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 500;
+    color: #f6d39c;
+    margin-bottom: 10px;
+}
+.ramadan-banner p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #f0dfd1;
+}
+@keyframes bannerAppear {
+    from {
+        opacity: 0;
+    }
+
+   to {
+        opacity: 1;
+    }
+}
+/* Footer */
+.site-footer {
+    text-align: center;
+    padding-bottom: 5px;
+}
+.site-footer p {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 16px;
+    color: #f1dfce;
+}
+.site-footer span {
+    display: block;
+    margin-top: 10px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #e4c9ae;
+}
+/* Tablet screen */
+@media (max-width: 750px) {
+
+    .ramadan-page {
+        padding: 20px 5%;
+        background-attachment: scroll;
+    }
+    .countdown-wrapper {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+    }
+    .countdown-card {
+        min-height: 120px;
+    }
+    .site-header {
+        padding: 14px;
+    }
+    .site-logo {
+        font-size: 16px;
+    }
+}
+/* Mobile screen */
+@media (max-width: 480px) {
+
+    .ramadan-page {
+        padding: 18px 15px;
+        gap: 30px;
+    }
+    .site-header {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+    .header-caption {
+        font-size: 10px;
+    }
+    .main-content {
+        padding: 25px 0;
+    }
+    .moon-symbol {
+        font-size: 48px;
+    }
+    .welcome-text {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+    .main-description {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+    .countdown-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        margin-top: 35px;
+    }
+    .countdown-card {
+        min-height: 105px;
+        padding: 14px 8px;
+    }
+    .countdown-card:last-child {
+        grid-column: 1 / -1;
+    }
+    .countdown-number {
+        font-size: 32px;
+    }
+    .countdown-label {
+        font-size: 13px;
+    }
+    .arrival-date {
+        font-size: 12px;
+        padding: 10px 15px;
+    }
+    .ramadan-banner {
+        padding: 20px 12px;
+    }
+    .ramadan-banner h2 {
+        font-size: 27px;
+    }
+    .ramadan-banner p {
+        font-size: 12px;
+    }
+    .site-footer p {
+        font-size: 14px;
+    }
+}

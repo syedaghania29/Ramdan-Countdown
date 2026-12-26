@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramadan Countdown</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="ramadan-page">
+        <!-- Navigation -->
+        <header class="site-header">
+            <div class="site-logo">
+                <span class="logo-moon">☾</span>
+                <span>Ramadan Countdown</span>
+            </div>
+            <div class="header-caption">
+                Faith · Peace · Blessings
+            </div>
+        </header>
+
+        <!-- Main countdown section -->
+        <section class="main-content">
+            <div class="moon-symbol">☾</div>
+            <p class="welcome-text">WELCOME TO</p>
+            <h1>Ramadan</h1>
+            <p class="main-description">
+                A time to purify the heart and spread kindness.
+            </p>
+
+            <!-- Countdown cards -->
+            <div class="countdown-wrapper" id="countdownWrapper">
+                <div class="countdown-card">
+                    <span class="countdown-number" id="months">00</span>
+                    <span class="countdown-label">Months</span>
+                </div>
+                <div class="countdown-card">
+                    <span class="countdown-number" id="days">00</span>
+                    <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-card">
+                    <span class="countdown-number" id="weeks">00</span>
+                    <span class="countdown-label">Weeks</span>
+                </div>
+                <div class="countdown-card">
+                    <span class="countdown-number" id="hours">00</span>
+                    <span class="countdown-label">Hours</span>
+                </div>
+                <div class="countdown-card">
+                    <span class="countdown-number" id="minutes">00</span>
+                    <span class="countdown-label">Minutes</span>
+                </div>
+            </div>
+
+            <!-- Seconds display -->
+            <div class="seconds-display" id="secondsDisplay">
+                <span id="seconds">00</span> seconds remaining
+            </div>
+
+            <!-- Expected date -->
+            <div class="arrival-date">
+                <span class="date-dot"></span>
+                Expected Arrival · 1448 AH
+            </div>
+
+            <!-- Ramadan Mubarak message -->
+            <div class="ramadan-banner" id="ramadanBanner" hidden>
+                <h2>Ramadan Mubarak!</h2>
+                <p> May this blessed month bring peace,
+                    happiness and countless blessings.</p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <p>May your heart be filled with Noor.</p>
+            <span>RAMADAN KAREEM · 1448 AH</span>
+        </footer>
+    </main>
+</body><script src="app.js"></script>
+</html>
